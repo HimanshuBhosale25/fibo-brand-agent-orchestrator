@@ -23,7 +23,7 @@ class FIBOJsonParams(BaseModel):
     """Structured JSON parameters for FIBO"""
     prompt: str
     negative_prompt: Optional[str] = ""
-    num_inference_steps: int = Field(30, ge=20, le=50)
+    num_inference_steps: int = Field(8, ge=5, le=50)
     guidance_scale: float = Field(3.5, ge=1.0, le=10.0)
     seed: Optional[int] = None
     # FIBO-specific parameters

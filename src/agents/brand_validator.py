@@ -7,6 +7,7 @@ from src.utils.config import Config
 from typing import Dict, Any
 import json
 
+
 def brand_validator_node(state: AgentState) -> Dict[str, Any]:
     """
     Agent 3: Validate generated parameters against brand guidelines
@@ -37,9 +38,11 @@ def brand_validator_node(state: AgentState) -> Dict[str, Any]:
         
         Return JSON with:
         - is_valid: boolean
-        - issues: array of compliance issues found
-        - suggestions: array of improvement suggestions
+        - issues: array of STRING compliance issues found (each issue must be a simple string)
+        - suggestions: array of STRING improvement suggestions (each suggestion must be a simple string)
         - corrections: object with corrected parameters if needed (color_palette, lighting, etc.)
+        
+        CRITICAL: issues and suggestions MUST be arrays of simple strings, not objects or dictionaries.
         """
         
         user_prompt = f"""Brand Guidelines:
@@ -57,17 +60,37 @@ def brand_validator_node(state: AgentState) -> Dict[str, Any]:
             HumanMessage(content=user_prompt)
         ])
         
+        # Ensure issues and suggestions are always string arrays
+        issues = result.get("issues", [])
+        suggestions = result.get("suggestions", [])
+        
+        # Convert to strings if they're dicts or other types
+        issues_str = []
+        for issue in issues:
+            if isinstance(issue, dict):
+                # If it's a dict, convert to descriptive string
+                issues_str.append(json.dumps(issue))
+            else:
+                issues_str.append(str(issue))
+        
+        suggestions_str = []
+        for suggestion in suggestions:
+            if isinstance(suggestion, dict):
+                suggestions_str.append(json.dumps(suggestion))
+            else:
+                suggestions_str.append(str(suggestion))
+        
         validated_params = params.model_copy()
-        if not result["is_valid"] and "corrections" in result:
+        if not result.get("is_valid", True) and "corrections" in result:
             corrections = result["corrections"]
             for key, value in corrections.items():
                 if hasattr(validated_params, key):
                     setattr(validated_params, key, value)
         
         validation = ValidationResult(
-            is_valid=result["is_valid"],
-            issues=result.get("issues", []),
-            suggestions=result.get("suggestions", []),
+            is_valid=result.get("is_valid", True),
+            issues=issues_str,
+            suggestions=suggestions_str,
             validated_params=validated_params
         )
         

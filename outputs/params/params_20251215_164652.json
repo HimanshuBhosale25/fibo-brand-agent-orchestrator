@@ -1,0 +1,18 @@
+{
+  "prompt": "A warm, comforting, and authentic morning scene on a rustic wooden table, beautifully capturing a cozy, natural modern lifestyle brand hero image. Two pristine white ceramic coffee mugs, featuring steaming coffee with frothy coffee texture, are thoughtfully placed on a round wooden tray. Adjacent to these items are an open notebook with blank pages, a sleek black pen, and a sophisticated pair of eyeglasses, all in sharp focus, embodying a sense of tranquil comfort. The rustic wooden table showcases a natural, rough wood grain and grainy dark wood texture, with subtle horizontal burn marks subtly integrated into the wooden board. In the background, gently out of focus with a shallow depth of field, sits a small plate holding a few inviting cookies, adding to the warm and inviting atmosphere. Photorealistic quality, highly detailed, inviting, tranquil.",
+  "negative_prompt": "blurry, low quality, cartoon, illustration, unrealistic, vibrant, cold colors, messy, dirty, distorted, ugly, noisy, disfigured, busy, oversaturated, artificial light, harsh shadows, reflections, bad composition, watermark, text, brand names, logos, human, people, hands, low resolution, out of frame, cropped, distorted items, overexposed, underexposed",
+  "num_inference_steps": 30,
+  "guidance_scale": 8.0,
+  "seed": 1824546460,
+  "camera_angle": "eye-level",
+  "fov": "normal",
+  "color_palette": [
+    "#3E241E",
+    "#6B402B",
+    "#DDCBAE",
+    "#1A1A1A",
+    "#633a1e"
+  ],
+  "lighting": "soft",
+  "composition": "asymmetrical"
+}

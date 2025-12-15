@@ -5,6 +5,7 @@ from typing import Dict, Any
 import json
 from datetime import datetime
 
+
 def fibo_generator_node(state: AgentState) -> Dict[str, Any]:
     """
     Final node: Generate image using FIBO with validated parameters
@@ -16,9 +17,16 @@ def fibo_generator_node(state: AgentState) -> Dict[str, Any]:
     params = state["refined_params"]
     
     try:
-        # Generate image
-        image_path = fibo_service.generate_image(params)
-        messages.append(f"Image generated successfully: {image_path}")
+        result = fibo_service.generate_image(params)
+        
+        image_path_8bit = result['image_path_8bit']
+        image_path_16bit = result.get('image_path_16bit')
+        generation_time = result.get('generation_time', 0)
+        
+        messages.append(f"Image generated in {generation_time}s")
+        messages.append(f"8-bit: {image_path_8bit}")
+        if image_path_16bit:
+            messages.append(f"16-bit: {image_path_16bit}")
         
         # Save JSON parameters for reproducibility
         generation_id = datetime.now().strftime("%Y%m%d_%H%M%S")
@@ -26,7 +34,7 @@ def fibo_generator_node(state: AgentState) -> Dict[str, Any]:
         messages.append(f"Parameters saved: {params_path}")
         
         return {
-            "generated_image_path": image_path,
+            "generated_image_path": image_path_8bit,  
             "saved_params_path": params_path,
             "messages": messages,
             "errors": []

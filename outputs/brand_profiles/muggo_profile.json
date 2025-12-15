@@ -1,0 +1,133 @@
+{
+  "color_palette": [
+    "Dark Brown (#3E241E, #3A2A1F, #4A2C1D)",
+    "Medium Brown (#6B402B, #6F4C2F, #9F623F)",
+    "Light Beige/Off-white (#d5c0aa, #f5f5f5, #E8E2D5, #F2F2F2, #B5936F, #FDFDFD, #E0E0E0, #DDCBAE, #f0f0f0)",
+    "Black/Dark Charcoal (#1A1A1A, #0F0906)",
+    "Warm Brown (#633a1e)",
+    "Metallic Silver/Grey (#9c9c9c, #9E9E9E)",
+    "Vibrant Orange/Yellow (e.g., #e69e3d, #EAB969)"
+  ],
+  "lighting": "soft, natural, sometimes dramatic",
+  "camera_angle": "eye-level, sometimes slightly high-angle",
+  "fov": "normal",
+  "composition": "centered or asymmetrical",
+  "brand_mood": "cozy, comforting, warm, inviting",
+  "brand_style": "rustic, natural, comforting",
+  "signature_elements": {
+    "logos_symbols": [],
+    "patterns_textures": [
+      "rough wood grain",
+      "grainy dark wood texture",
+      "horizontal burn marks on wooden board",
+      "burlap weave",
+      "woven hessian texture",
+      "feathery texture",
+      "smooth ceramic finish",
+      "smooth ceramic glaze",
+      "matte ceramic finish",
+      "frothy coffee texture",
+      "crispy meringue texture",
+      "waffle-pattern (on cookies)",
+      "newspaper print texture",
+      "glossy chocolate filling",
+      "rough cookie texture",
+      "rough roasted coffee bean surface",
+      "brushed metallic sheen",
+      "ethereal smoke wisps",
+      "textured light brown background with subtle brushstrokes"
+    ],
+    "unique_shapes": [
+      "cylindrical mugs",
+      "round ceramic mugs with handles",
+      "rounded ceramic mugs with curved handles",
+      "squared mug handles",
+      "circular cookies",
+      "star-shaped chocolate centers",
+      "thin round lemon slices",
+      "irregular meringue mounds",
+      "spherical wooden beads",
+      "rectangular wooden planks",
+      "linear small wooden clothespins",
+      "elliptical ceramic saucers",
+      "elongated metallic spoons",
+      "irregular oval coffee beans",
+      "fluid, organic smoke trails",
+      "irregular organic shapes of cinnamon sticks",
+      "rounded edges of wooden tray"
+    ],
+    "typography_elements": [
+      "serif body text (on newspaper)",
+      "bold sans-serif headline text (on newspaper)"
+    ],
+    "color_treatments": [
+      "natural/earthy color palette",
+      "warm tones/undertones",
+      "natural saturation",
+      "high contrast (especially warm foreground against dark background)",
+      "monochromatic black mug contrasting with warm browns and yellows",
+      "vibrant primary color accents (e.g., orange, yellow) against earthy and neutral tones"
+    ]
+  },
+  "visual_motifs": [
+    "rustic aesthetics",
+    "natural materials and elements",
+    "comfort and warmth",
+    "food and beverage (especially coffee and baked goods)",
+    "artisanal craftsmanship",
+    "homemade feel",
+    "simplicity",
+    "domesticity",
+    "organic shapes"
+  ],
+  "product_presentation": {
+    "typical_placement": "products (typically mugs, cookies, coffee beans) are meticulously arranged or scattered on textured surfaces such as rustic wood, woven fabrics (burlap, hessian), or newspaper, often with cookies placed on mug rims or alongside.",
+    "typical_background": "textured (rustic wooden surfaces, woven fabrics, abstract warm-toned blends) or solid dark backgrounds, occasionally featuring plain walls or blurred natural elements like green leaves.",
+    "typical_focus": "shallow-depth-of-field, with selective focus on main product"
+  },
+  "context_settings": {
+    "environments": [
+      "indoor home settings",
+      "cozy cafe environments",
+      "rustic kitchens",
+      "lifestyle scenes",
+      "studio tabletop setups"
+    ],
+    "common_props": [
+      "ceramic mugs (white, black, sometimes with colored rims)",
+      "dark coffee",
+      "roasted coffee beans",
+      "various cookies (meringues, chocolate chip, sandwich, waffle-patterned, star-topped)",
+      "wooden surfaces (coasters, tables, planks, trays, serving boards)",
+      "woven fabrics (burlap, hessian)",
+      "metallic spoons (stainless steel, elongated)",
+      "ceramic saucers",
+      "cinnamon sticks",
+      "lemon slices",
+      "small wooden clothespins",
+      "decorative wooden beads and feathers",
+      "newspaper sheets",
+      "green leaves"
+    ],
+    "human_element": "none"
+  },
+  "brand_personality": [
+    "cozy",
+    "authentic",
+    "comforting",
+    "inviting",
+    "warm"
+  ],
+  "aesthetic_profile": {
+    "primary_aesthetic": "rustic, homely comfort, natural, artisanal, hygge",
+    "editing_approach": "warm-tones, natural colors and saturation, clean, soft shadows, balanced to high-contrast, sometimes with slight film-grain",
+    "quality_level": "professional, editorial"
+  },
+  "consistency_score": 0.9,
+  "brand_prompt_template": "A professional, editorial image conveying a cozy, comforting, warm, and authentic mood, showcasing ceramic mugs, coffee, and artisanal baked goods, meticulously arranged on rustic wooden surfaces and woven fabrics within natural, soft-lit indoor home or cafe settings. The visual style features an earthy color palette with warm tones, natural saturation, shallow depth of field, and eye-level or slightly high-angle composition, emphasizing natural materials, handcrafted textures, and a complete absence of human presence.",
+  "_metadata": {
+    "brand_name": "Muggo",
+    "created_at": "2025-12-15T16:09:04.582153",
+    "version": "2.0_comprehensive"
+  }
+}

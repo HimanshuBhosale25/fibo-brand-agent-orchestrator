@@ -18,8 +18,8 @@ class Config:
     LANGCHAIN_API_KEY = os.getenv("LANGCHAIN_API_KEY", "")
     
     # Agent settings
-    MAX_REFINEMENT_ITERATIONS = 2
-    QUALITY_THRESHOLD = 0.8
+    MAX_REFINEMENT_ITERATIONS = 3
+    QUALITY_THRESHOLD = 0.85
     
     # Output settings
     OUTPUT_DIR = Path("outputs")

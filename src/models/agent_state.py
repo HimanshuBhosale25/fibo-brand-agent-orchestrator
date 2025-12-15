@@ -1,11 +1,11 @@
-from typing import TypedDict, List, Optional, Dict, Any, Annotated
-from operator import add
+from typing import TypedDict, List, Optional, Dict, Any
 from src.models.schemas import (
     AnalyzedRequirements, 
     FIBOJsonParams, 
     ValidationResult,
     GenerationRequest
 )
+
 
 class AgentState(TypedDict):
     """
@@ -36,6 +36,5 @@ class AgentState(TypedDict):
     generated_image_path: Optional[str]
     saved_params_path: Optional[str]
     
-    # Logging/debugging
-    messages: Annotated[List[str], add]  # Accumulates messages from each agent
-    errors: Annotated[List[str], add]
+    messages: List[str]
+    errors: List[str]
