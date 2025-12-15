@@ -11,6 +11,3 @@ wheels/
 
 # Environment file
 .env
-
-# Oupput folder
-outputs/
